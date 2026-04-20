@@ -1,0 +1,7 @@
+pip install qiskit
+pip install qiskit-machine-learning
+pip install scikit-learn
+pip install pandas
+pip install numpy
+pip install matplotlib
+pip install seaborn
